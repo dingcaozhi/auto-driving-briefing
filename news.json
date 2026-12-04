@@ -1,177 +1,159 @@
 {
-  "lastUpdated": "2026-12-02 22:13:23",
-  "totalCount": 29,
+  "lastUpdated": "2026-12-04 01:35:37",
+  "totalCount": 26,
   "news": [
     {
-      "id": "https://www.bjnews.com.cn/detail/1796203562169496.html",
-      "title": "交通事故后受害人有旧疾就能少赔？法院：全责方须全额赔付医疗费",
-      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
-      "source": "Bjnews",
-      "date": "2026-12-02",
-      "url": "https://www.bjnews.com.cn/detail/1796203562169496.html",
-      "category": "industry"
-    },
-    {
-      "id": "https://www.bjnews.com.cn/detail/1796188803129242.html",
-      "title": "北京发布入境消费24条：老字号进免税店，离境退税“即买即退”",
-      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
-      "source": "Bjnews",
-      "date": "2026-12-02",
-      "url": "https://www.bjnews.com.cn/detail/1796188803129242.html",
+      "id": "http://baijiahao.baidu.com/s?id=1883559837771220933",
+      "title": "计划引进1400余人！湖北发布高端人才需求岗位目录..",
+      "summary": "",
+      "source": "News_Baidu",
+      "date": "2026-12-03",
+      "url": "http://baijiahao.baidu.com/s?id=1883559837771220933",
       "category": "product"
     },
     {
-      "id": "https://www.ithome.com/1/035/822.htm",
-      "title": "首个在阿联酋落地高速 NOA：AITO 问界以迪拜为基地拓展中东市场，M9 当地起售价约合 80 万元",
-      "summary": "IT之家 12 月 2 日消息，赛力斯集团宣布，旗下豪华智能电动汽车品牌 AITO 问界于当地时间 11 月 28 日在阿联酋迪拜举行品牌发布活动，并推出 AITO 9 和 AITO 5 两款车型。 其中，AITO 9 对应国内问界 M9 车型，AITO 5 对应国内问界 M5，两款车型同步开启客户...",
+      "id": "http://baijiahao.baidu.com/s?id=1883554445171548593",
+      "title": "电影《原始人出没》全国启幕 揭开古人类演化史",
+      "summary": "",
+      "source": "News_Baidu",
+      "date": "2026-12-03",
+      "url": "http://baijiahao.baidu.com/s?id=1883554445171548593",
+      "category": "industry"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883560072492504949",
+      "title": "学习手记｜“超大规模创新试验场”里的新机遇",
+      "summary": "",
+      "source": "News_Baidu",
+      "date": "2026-12-03",
+      "url": "http://baijiahao.baidu.com/s?id=1883560072492504949",
+      "category": "industry"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883543969811946664",
+      "title": "江西举行第十五个122“全国交通安全日”主题活动",
+      "summary": "",
+      "source": "News_Baidu",
+      "date": "2026-12-03",
+      "url": "http://baijiahao.baidu.com/s?id=1883543969811946664",
+      "category": "industry"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883558367932358365",
+      "title": "直击“应急使命·2026”演习：从一栋楼到一座城，..",
+      "summary": "",
+      "source": "News_Baidu",
+      "date": "2026-12-03",
+      "url": "http://baijiahao.baidu.com/s?id=1883558367932358365",
+      "category": "industry"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883560308212643332",
+      "title": "学习手记丨“超大规模创新试验场”里的新机遇",
+      "summary": "",
+      "source": "News_Baidu",
+      "date": "2026-12-03",
+      "url": "http://baijiahao.baidu.com/s?id=1883560308212643332",
+      "category": "industry"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883550292165999487",
+      "title": "上海地铁21号线亮相！潮汐座椅、立体吹风，还有各种..",
+      "summary": "",
+      "source": "News_Baidu",
+      "date": "2026-12-03",
+      "url": "http://baijiahao.baidu.com/s?id=1883550292165999487",
+      "category": "industry"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883560468156054891",
+      "title": "宏亮瞻局｜“三十而立”，中国航展的腾飞之路（上）",
+      "summary": "",
+      "source": "News_Baidu",
+      "date": "2026-12-03",
+      "url": "http://baijiahao.baidu.com/s?id=1883560468156054891",
+      "category": "industry"
+    },
+    {
+      "id": "https://www.ithome.com/1/036/615.htm",
+      "title": "丰田目标到 2031 财年末削减 8 万亿日元现金储备：提升股东回报与研发支出",
+      "summary": "IT之家 12 月 3 日消息，《日经亚洲》当地时间今日报道称，丰田汽车目标到 2031 财年末（2031 年 3 月）将其用于应对紧急情况的现金储备规模从上一财年末的 15 万亿日元削减至 7 万亿日元。 报道指出，这里提到的“现金储备”不包含金融运营费用。丰田汽车的现金储备此前在三年间增长了 7...",
       "source": "Ithome",
-      "date": "2026-12-02",
-      "url": "https://www.ithome.com/1/035/822.htm",
+      "date": "2026-12-03",
+      "url": "https://www.ithome.com/1/036/615.htm",
       "category": "industry"
     },
     {
-      "id": "https://www.nbd.com.cn/articles/2026-12-02/4665866.html",
-      "title": "新的主线出现了——道达投资手记",
-      "summary": "今天有4个宽基指数创下本轮反弹新高，这将对其他宽基指数有指引作用。短期关注上证指数能否突破10月27日的高点3708点，若突破，则反弹行情将获得确认。各大宽基指数已整理两天，向上继续展开反弹，短则在明天，长则还需等待几个交易日。本轮反弹才4个交易日，距离结束尚早。操作上，在求稳的基础上，寻求积极进取...",
-      "source": "Nbd_Cn",
-      "date": "2026-12-02",
-      "url": "https://www.nbd.com.cn/articles/2026-12-02/4665866.html",
+      "id": "https://www.ithome.com/1/036/611.htm",
+      "title": "小马智行获长沙自动驾驶汽车测试号牌，第七代 Robotaxi 开展 L4 级路测",
+      "summary": "IT之家 12 月 3 日消息，小马智行今日发文，11 月 30 日，国家重点研发计划“车路云协同关键技术验证及综合应用示范项目”启动会暨自动驾驶汽车测试号牌发放仪式在长沙举行。小马智行获颁长沙市自动驾驶汽车测试号牌，这意味着小马智行正式进入长沙智能网联汽车测试体系。 IT之家从官方介绍获悉，长沙是...",
+      "source": "Ithome",
+      "date": "2026-12-03",
+      "url": "https://www.ithome.com/1/036/611.htm",
       "category": "industry"
     },
     {
-      "id": "https://www.bjnews.com.cn/detail/1796203564169497.html",
-      "title": "电动自行车相撞致人伤残，伤者未戴头盔被判自负部分责任",
+      "id": "http://baijiahao.baidu.com/s?id=1883547518142898284",
+      "title": "株洲首个普惠型公共智算平台亮相",
+      "summary": "",
+      "source": "News_Baidu",
+      "date": "2026-12-03",
+      "url": "http://baijiahao.baidu.com/s?id=1883547518142898284",
+      "category": "industry"
+    },
+    {
+      "id": "https://www.bjnews.com.cn/detail/1796299141129400.html",
+      "title": "感受“变老”和视障，在这里可体验特殊群体的“出行难”",
       "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
       "source": "Bjnews",
-      "date": "2026-12-02",
-      "url": "https://www.bjnews.com.cn/detail/1796203564169497.html",
+      "date": "2026-12-03",
+      "url": "https://www.bjnews.com.cn/detail/1796299141129400.html",
       "category": "industry"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1883454213186508133",
-      "title": "逛商场、集印章、AI智能装备吸睛亮相｜冰城122交..",
-      "summary": "",
-      "source": "News_Baidu",
-      "date": "2026-12-02",
-      "url": "http://baijiahao.baidu.com/s?id=1883454213186508133",
-      "category": "industry"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1883453220359617662",
-      "title": "我驻哈萨克斯坦使领馆提醒中国跨境运输司机注意出行安..",
-      "summary": "",
-      "source": "News_Baidu",
-      "date": "2026-12-02",
-      "url": "http://baijiahao.baidu.com/s?id=1883453220359617662",
-      "category": "industry"
-    },
-    {
-      "id": "http://www.eeo.com.cn/2026/1202/1110751.shtml",
-      "title": "凯迪拉克XT5换装“神经系统”：豪华品牌燃油车的智能化突围",
-      "summary": "",
-      "source": "Eeo",
-      "date": "2026-12-02",
-      "url": "http://www.eeo.com.cn/2026/1202/1110751.shtml",
-      "category": "industry"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/sh/2026/12-02/10741487.shtml",
-      "title": "2023年以来山东各级法院受理道交案件40.8万件",
-      "summary": "中新网济南12月2日电 (记者 梁犇)山东省高级人民法院党组成员、副院长孙英12月2日通报称，2023年以来，该省各级法院受理道路交通事故损害赔偿责任纠纷案件(以下简称“道交案件”)408809件，年均收案10万件以上，一直位居该省法院民事案件收案数量前五位；审结388502件，各项质效指标连续多年...",
+      "id": "https://www.chinanews.com.cn/tp/2026/12-03/10742239.shtml",
+      "title": "第八届浙江国际智慧交通产业博览会在浙江杭州开幕",
+      "summary": "12月3日，观众在“司机之家”里体验理疗机器人。当日，第八届浙江国际智慧交通产业博览会在浙江省杭州市开幕。本届博览会共#8204;214家企业参展#8204;，#8204;六大#8204;主题馆#8204;聚焦#8204;人工智能+交通运输、公路轨道、航空产业（低空经济）、港航物流（航运服务）、绿色...",
       "source": "Chinanews",
-      "date": "2026-12-02",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741487.shtml",
+      "date": "2026-12-03",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742239.shtml",
       "category": "industry"
     },
     {
-      "id": "https://www.21jingji.com/article/20261202/herald/b09c5c447b6fd75362db92874e9225b5.html",
-      "title": "当床垫厂商开始发“睡眠AI Token”",
-      "summary": "",
-      "source": "21Jingji",
-      "date": "2026-12-02",
-      "url": "https://www.21jingji.com/article/20261202/herald/b09c5c447b6fd75362db92874e9225b5.html",
+      "id": "https://news.cri.cn/20261203/52972b4a-1cb5-44c0-85fa-8220e3c6571f.html",
+      "title": "[视频]【勇毅前行开新局——2026年中国经济回望】加快建设先进制造业集群 拓展中国制造新优势",
+      "summary": "央视网消息（新闻联播）：今年是“十五五”开局之年。今年以来，在以习近平同志为核心的党中央坚强领导下，各地区各部门靠前发力、主动作为，有效应对内外风险挑战，我国经济顶压前行，保持向新向优向好发展态势，展现出强大韧性和活力，“十五五”开局良好。《新闻联播》从今天（12月3日）开始推出系列报道《勇毅前行开...",
+      "source": "Cri_Cn",
+      "date": "2026-12-03",
+      "url": "https://news.cri.cn/20261203/52972b4a-1cb5-44c0-85fa-8220e3c6571f.html",
       "category": "industry"
     },
     {
-      "id": "https://www.21jingji.com/article/20261202/herald/b70008f46afa9eb01514bcab9755a29e.html",
-      "title": "12月“粤能学”课程上新！紧扣产业民生所需，以技能培训赋能就业增收",
-      "summary": "",
-      "source": "21Jingji",
-      "date": "2026-12-02",
-      "url": "https://www.21jingji.com/article/20261202/herald/b70008f46afa9eb01514bcab9755a29e.html",
-      "category": "industry"
-    },
-    {
-      "id": "https://cn.investing.com/news/stock-market-news/article-3695353",
-      "title": "英伟达(NVDA.US)华盛顿GTC奏响“AI商业化狂想曲”! Rubin月出货逾千柜 智能体加速渗透 物理AI拉开生产率变革序幕",
-      "summary": "英伟达(NVDA.US)华盛顿GTC奏响“AI商业化狂想曲”! Rubin月出货逾千柜 智能体加速渗透 物理AI拉开生产率变革序幕...",
-      "source": "Investing_Cn",
-      "date": "2026-12-02",
-      "url": "https://cn.investing.com/news/stock-market-news/article-3695353",
-      "category": "industry"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1883453220202443045",
-      "title": "当年捕虫做标本的少年 如今和老师同台授课——记遵义..",
+      "id": "http://baijiahao.baidu.com/s?id=1883553766181487649",
+      "title": "勇毅前行开新局——2026年中国经济回望丨加快建设..",
       "summary": "",
       "source": "News_Baidu",
-      "date": "2026-12-02",
-      "url": "http://baijiahao.baidu.com/s?id=1883453220202443045",
+      "date": "2026-12-03",
+      "url": "http://baijiahao.baidu.com/s?id=1883553766181487649",
       "category": "industry"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1883432954601652437",
-      "title": "防御性驾驶科普+辅助驾驶体验双管齐下：为新手上路筑..",
-      "summary": "",
-      "source": "News_Baidu",
-      "date": "2026-12-02",
-      "url": "http://baijiahao.baidu.com/s?id=1883432954601652437",
+      "id": "https://www.ithome.com/1/036/604.htm",
+      "title": "全新智己 LS9 内饰官图公布：30 英寸 6K 全景座舱屏，12 月 10 日亮相",
+      "summary": "IT之家 12 月 3 日消息，智己汽车今日公布全新智己 LS9 内饰官图，新车将于 12 月 10 日亮相。 据其介绍，该车搭载高通骁龙 8797 旗舰芯片，配备 30 英寸 6K 全景智慧座舱屏，千问大模型全面加持更聪明的 IM Claw 龙虾智能体。 IT之家注意到，该车将全系标配三激光全维感...",
+      "source": "Ithome",
+      "date": "2026-12-03",
+      "url": "https://www.ithome.com/1/036/604.htm",
       "category": "industry"
     },
     {
-      "id": "https://www.21jingji.com/article/20261202/herald/8c490dd72c1d7f4cdc1d332f5fbe2c3c.html",
-      "title": "梅州：一出客家山歌剧的文化远航",
-      "summary": "",
-      "source": "21Jingji",
+      "id": "https://www.thenews.com.pk/latest/1426098-motional-launches-fully-driverless-robotaxis-on-uber-in-las-vegas",
+      "title": "Motional launches fully driverless Robotaxis on Uber in Las Vegas",
+      "summary": "Hyundai-backed Motional started completely autonomous paid cab trips on Uber’s platform in Las Vegas on Wednesday, debuting its self-driving taxi serv...",
+      "source": "The News International",
       "date": "2026-12-02",
-      "url": "https://www.21jingji.com/article/20261202/herald/8c490dd72c1d7f4cdc1d332f5fbe2c3c.html",
-      "category": "industry"
-    },
-    {
-      "id": "https://www.iimedia.cn/c1061/121114.html",
-      "title": "2026年中国消费者对新能源电动车价格内卷的担忧：减配降本顾虑突出，贬值与售后保障受关注",
-      "summary": "艾媒数据中心（data.iimedia.cn）显示，2026年消费者认为新能源电动车价格内卷最可能带来车企减配降本、品质缩水，新车贬值快和售后体系不完善也被较多提及，仅少数消费者认为没有问题。...",
-      "source": "Iimedia_Cn",
-      "date": "2026-12-02",
-      "url": "https://www.iimedia.cn/c1061/121114.html",
-      "category": "industry"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1883450537221141598",
-      "title": "魏庆坡：辅助驾驶的技术风险，如何兜底？｜京华学记",
-      "summary": "",
-      "source": "News_Baidu",
-      "date": "2026-12-02",
-      "url": "http://baijiahao.baidu.com/s?id=1883450537221141598",
-      "category": "tech"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-02/10741405.shtml",
-      "title": "“钢铁丝路”跑出东北振兴加速度",
-      "summary": "作为东北地区规模最大的国家级中欧班列枢纽，中欧班列(沈阳)集结中心自2023年3月投运以来，已累计往返开行班列2400余列、运输货物超25万标箱，单日最高往返开行9列，箱均货值达7万美元。...",
-      "source": "Chinanews",
-      "date": "2026-12-02",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741405.shtml",
-      "category": "industry"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1883454523377863872",
-      "title": "我的移动故事｜以智守安，以柔赋能，共绘物联产业新图..",
-      "summary": "",
-      "source": "News_Baidu",
-      "date": "2026-12-02",
-      "url": "http://baijiahao.baidu.com/s?id=1883454523377863872",
-      "category": "industry"
+      "url": "https://www.thenews.com.pk/latest/1426098-motional-launches-fully-driverless-robotaxis-on-uber-in-las-vegas",
+      "category": "product"
     },
     {
       "id": "https://www.techradar.com/vehicle-tech/self-driving-vehicles/new-york-bans-monthly-subscription-fees-for-built-in-car-features-but-autonomous-driving-is-a-glaring-loophole",
@@ -181,6 +163,24 @@
       "date": "2026-12-02",
       "url": "https://www.techradar.com/vehicle-tech/self-driving-vehicles/new-york-bans-monthly-subscription-fees-for-built-in-car-features-but-autonomous-driving-is-a-glaring-loophole",
       "category": "industry"
+    },
+    {
+      "id": "https://www.theverge.com/transportation/1048349/waymo-taps-amds-chips-to-help-power-its-robotaxi-brain",
+      "title": "Waymo taps AMD’s chips to help power its robotaxi ‘brain’.",
+      "summary": "We already knew Waymo was using AMD’s chips, but the new agreement finally clarifies the chipmaker’s exact role. Waymo says it’s deploying AMD’s energ...",
+      "source": "The Verge",
+      "date": "2026-12-01",
+      "url": "https://www.theverge.com/transportation/1048349/waymo-taps-amds-chips-to-help-power-its-robotaxi-brain",
+      "category": "tech"
+    },
+    {
+      "id": "https://www.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/kodiak-ai-publishes-2026-voluntary-safety-self-assessment-as-it-prepares-to-launch-unsupervised-autonomous-highway-operations-by-end-of-year/2481181",
+      "title": "Kodiak AI Publishes 2026 Voluntary Safety Self-Assessment As It Prepares To Launch Unsupervised Autonomous Highway Operations By End Of Year",
+      "summary": "The Safety Report details the rigorous engineering, testing and operational protocols behind the company’s autonomous driving technology...",
+      "source": "The Manila Times",
+      "date": "2026-12-01",
+      "url": "https://www.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/kodiak-ai-publishes-2026-voluntary-safety-self-assessment-as-it-prepares-to-launch-unsupervised-autonomous-highway-operations-by-end-of-year/2481181",
+      "category": "product"
     }
   ]
 }
