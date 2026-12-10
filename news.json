@@ -1,167 +1,149 @@
 {
-  "lastUpdated": "2026-12-09 12:09:04",
-  "totalCount": 28,
+  "lastUpdated": "2026-12-10 14:56:05",
+  "totalCount": 25,
   "news": [
     {
-      "id": "https://www.ithome.com/1/038/972.htm",
-      "title": "AMG 首款纯电 C 级车型 AMG C53 EV 发布：680 马力，破百仅需约 3 秒",
-      "summary": "IT之家 12 月 9 日消息，北京时间今天（9 日）清晨，奔驰发布了 AMG 首款纯电 C 级轿车 ——2028 款梅赛德斯-AMG C53 EV。新车拥有更具攻击性的外观、双电机四驱系统，以及模拟换挡和声浪。 C53 的外观与普通 C 级纯电车型有明显区别，最直观的变化来自前格栅。原先华丽的像素...",
+      "id": "https://www.ithome.com/1/039/663.htm",
+      "title": "比亚迪半导体推出二代偏航率传感器 BIE1T7A1：辅助驾驶、无人机导航都能用",
+      "summary": "IT之家 12 月 10 日消息，比亚迪半导体今天（10 日）宣布推出二代偏航率传感器 ——BIE1T7A1，是集成三轴陀螺和三轴加速度计的通用型惯性测量单元。 据介绍，该产品主要用于测量汽车行驶过程中车辆的俯仰角、翻滚角、偏航角以及汽车前进方向上纵向加速度、横向加速度、重力加速度；还可与 GNSS...",
       "source": "Ithome",
-      "date": "2026-12-09",
-      "url": "https://www.ithome.com/1/038/972.htm",
+      "date": "2026-12-10",
+      "url": "https://www.ithome.com/1/039/663.htm",
+      "category": "industry"
+    },
+    {
+      "id": "https://post.smzdm.com/p/awwmzm34/",
+      "title": "发动机灯亮了别急着清码！2分钟自读故障码，这4个坑别踩",
+      "summary": "发动机灯亮了别急着清码！2分钟自读故障码，这4个坑别踩仪表台上那个小发动机图标突然亮起，大多数人的心凉半截：完了，又要大出血。到了店里，师傅插上电脑看了一眼，报出一串更换项目——你根本不知道怎么反驳。其实这盏灯亮得有多吓人，一半取决于故障，一半取决于信息......",
+      "source": "Smzdm",
+      "date": "2026-12-10",
+      "url": "https://post.smzdm.com/p/awwmzm34/",
+      "category": "industry"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-10/10745958.shtml",
+      "title": "国产自主品牌汽车为何受年轻人认可？性价比高是首因",
+      "summary": "",
+      "source": "Chinanews",
+      "date": "2026-12-10",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745958.shtml",
+      "category": "industry"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261210/herald/cbdc9add615e0e4503023805f6a0767f.html",
+      "title": "智能汽车产业发展迈入下半场，机构预计2027年智驾产业链有望进入放量周期丨盘中雷达",
+      "summary": "",
+      "source": "21Jingji",
+      "date": "2026-12-10",
+      "url": "https://www.21jingji.com/article/20261210/herald/cbdc9add615e0e4503023805f6a0767f.html",
+      "category": "industry"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261210/herald/71d2404012b5bbb7c4bb5bb9864cd4f3.html",
+      "title": "关于智驾收费，业内建议：应“兜底承诺”",
+      "summary": "",
+      "source": "21Jingji",
+      "date": "2026-12-10",
+      "url": "https://www.21jingji.com/article/20261210/herald/71d2404012b5bbb7c4bb5bb9864cd4f3.html",
+      "category": "industry"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/gn/2026/12-10/10745965.shtml",
+      "title": "从军迷狂欢到全民奔赴 中国航展为何“一票难求”？",
+      "summary": "",
+      "source": "Chinanews",
+      "date": "2026-12-10",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745965.shtml",
+      "category": "industry"
+    },
+    {
+      "id": "https://post.smzdm.com/p/a5r0op78/",
+      "title": "北京智驾险上线，L2首批只保372款新车：先分清「先赔」和「担责」",
+      "summary": "现在在北京买一辆带城市领航的新车，要算两笔账。一笔是智驾包：特斯拉辅助驾驶买断6.4万元。蔚来NOP+到期后380元/月，小鹏计划2027年二季度改成订阅。另一笔是保险，名字从“新能源车险”换成了“智能网联新能源汽车商业保险”。第一财经12月8日，这份被......",
+      "source": "Smzdm",
+      "date": "2026-12-10",
+      "url": "https://post.smzdm.com/p/a5r0op78/",
       "category": "product"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884053764793922205",
-      "title": "舞台｜城尚｜把日子过得有滋有味",
+      "id": "https://www.21jingji.com/article/20261210/herald/f39f10c82277aeb413d004cbe42e4cb9.html",
+      "title": "“为了抢票定了8个闹钟”！从军迷狂欢到全民奔赴，中国航展为何“一票难求”？",
       "summary": "",
-      "source": "News_Baidu",
-      "date": "2026-12-09",
-      "url": "http://baijiahao.baidu.com/s?id=1884053764793922205",
+      "source": "21Jingji",
+      "date": "2026-12-10",
+      "url": "https://www.21jingji.com/article/20261210/herald/f39f10c82277aeb413d004cbe42e4cb9.html",
       "category": "industry"
     },
     {
-      "id": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcpaus5699935.d.html?vt=4",
-      "title": "当‘外国老司机’第一次开进北京胡同，它认不出待转区、绕不开外卖电驴、还把路灯阴影当停止线——这到底是算法的水土不服，还是中国城市交通正在生成自己的AI方言？",
-      "summary": "北京胡同为什么成了智驾的“方言考场” 场景本身超出常规训练分布：胡同车道狭窄、没有车道线，车流里混行着电瓶车、行人和游客，属于智驾中典型的“无图”环境。 电瓶车行为高度随机：在胡同中电瓶车往往速度更快、方向非常随机，系统必须实时判断其位置和趋势，而不是按固定轨...",
-      "source": "Sina_Cn",
-      "date": "2026-12-09",
-      "url": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcpaus5699935.d.html?vt=4",
+      "id": "https://post.smzdm.com/p/a70gnpmd/",
+      "title": "6.4万、没有订阅：特斯拉国行FSD只给HW4，还要等2到6周",
+      "summary": "12月4日晚上，特斯拉中国开始分批推送新版软件，版本号 2026.26.300.12 和 2026.14.300.5。憋了多年的那套东西终于落地，但名字换了——官方现在叫它「特斯拉辅助驾驶套件」。理由很硬：L2 级，不允许用\"自动驾驶\"这个词。知乎钛媒体......",
+      "source": "Smzdm",
+      "date": "2026-12-10",
+      "url": "https://post.smzdm.com/p/a70gnpmd/",
+      "category": "industry"
+    },
+    {
+      "id": "https://post.smzdm.com/p/am9o83ok/",
+      "title": "8.5米的大块头也能自己开了！文远知行发布L4级无人巴士 用了8颗激光雷达",
+      "summary": "快科技12月10日消息，据文远知行官方消息，12月9日，文远知行携手广州公交集团下属智驾未来、广汽领程、厦门金旅，正式发布新一代L4级自动驾驶巴士Robobus LQR。与常见的小型无人接驳车不同，L......",
+      "source": "Smzdm",
+      "date": "2026-12-10",
+      "url": "https://post.smzdm.com/p/am9o83ok/",
+      "category": "product"
+    },
+    {
+      "id": "https://post.smzdm.com/p/awwmzdn4/",
+      "title": "用中国技术？GTI冲340马力，第九代高尔夫开始研发",
+      "summary": "朋友们，大众已经正式启动第九代高尔夫的研发工作，内部代号Mk9，内部人士将其形容为2008年第五代到第六代的过渡。说白了，就是外观焕新、内饰更高端、做工更精致，但本质上就是现款第八代的全面改进版，并不是一款从零开始研发的全新车型。第九代高尔夫在外观上将致......",
+      "source": "Smzdm",
+      "date": "2026-12-10",
+      "url": "https://post.smzdm.com/p/awwmzdn4/",
       "category": "tech"
     },
     {
-      "id": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcnwnu5722141.d.html?vt=4",
-      "title": "八一飞行表演队与俄罗斯‘勇士’同台，阿联酋‘骑士’驾驶中国教练机返场——这场航展的空中外交，正在悄悄改写哪些国际认知坐标？",
-      "summary": "这场航展最先改写的认知坐标，是7架全部换装L-15E的阿联酋“骑士”让外军表演队驾驶中国造教练机在中国上空完成特技表演，把中国航空装备从“被观看的展品”变成“被专业用户信......",
-      "source": "Sina_Cn",
-      "date": "2026-12-09",
-      "url": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcnwnu5722141.d.html?vt=4",
+      "id": "https://www.zaobao.com.sg/news/china/story20261210-10132035",
+      "title": "美众院通过法案 拟禁止中国汽车进入美国至少至2042年",
+      "summary": "美国众议院通过一项获两党支持的法案，拟禁止中国汽车在美国进口、销售或生产至少15年，以保护美国本土汽车产业及维护国家安全。但法案在参议院仍面临阻力，能否最终成法尚不明朗。...",
+      "source": "Zaobao",
+      "date": "2026-12-10",
+      "url": "https://www.zaobao.com.sg/news/china/story20261210-10132035",
       "category": "industry"
     },
     {
-      "id": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcnsey2517918.d.html?vt=4",
-      "title": "从2005年高考志愿到歼-10C拉出七道彩虹，一位女飞行员的二十年如何映照中国空军现代化进程？",
-      "summary": "2005年把高考志愿填向空军航空大学的何晓莉，今年已第7次亮相中国航展、驾驶歼-10C拉出彩烟；她回望二十年，最直观的刻度是从歼-10A换到歼-10C......",
-      "source": "Sina_Cn",
-      "date": "2026-12-09",
-      "url": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcnsey2517918.d.html?vt=4",
+      "id": "https://www.21jingji.com/article/20261210/herald/889f5859d1a7a914948dd57c82950e22.html",
+      "title": "见谈小羊哥：2027智驾全面收费潮，边界在哪？",
+      "summary": "",
+      "source": "21Jingji",
+      "date": "2026-12-10",
+      "url": "https://www.21jingji.com/article/20261210/herald/889f5859d1a7a914948dd57c82950e22.html",
       "category": "industry"
     },
     {
-      "id": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcnsew5742853.d.html?vt=4",
-      "title": "当一个‘美国老司机’初闯北京胡同，FSD V14的‘科目一挂科’暴露了哪些中国智驾落地的底层鸿沟？",
-      "summary": "特斯拉FSD V14在北京胡同实测中呈现出典型反差：车技像老司机但交规细节挂科，压线、误读右转红灯、不认待转区，甚至连胡同里的共享单车和悬空栏杆都识别不了。 胡同实测暴露了哪些具体短板 车控层面：变道、跟车、窄路会车动作连贯丝滑，遇占道车辆能主动倒车腾空间，整...",
-      "source": "Sina_Cn",
-      "date": "2026-12-09",
-      "url": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcnsew5742853.d.html?vt=4",
+      "id": "https://www.ithome.com/1/039/618.htm",
+      "title": "文远知行发布升级版 RobobusLQR，有望成为广州自动驾驶公交主力车型",
+      "summary": "IT之家 12 月 10 日消息，12 月 9 日，文远知行联合广州公交集团下属智驾未来、广汽领程、厦门金旅，正式发布升级版 RobobusLQR。 据介绍，新品围绕真实公交运营需求，LQR 在第一代车型基础上完成系统迭代、空间优化与安全冗余升级。8.5 米车身提供宽敞的乘坐空间，满足城市公交的运载...",
+      "source": "Ithome",
+      "date": "2026-12-10",
+      "url": "https://www.ithome.com/1/039/618.htm",
+      "category": "product"
+    },
+    {
+      "id": "https://news.smm.cn/news/ZCNVZL5CMP2YJUF64HXFVKLFIZMZEOUVS7WVXQA",
+      "title": "【12.10锂电快讯】山东：推进低空装备等项目建设 常态化开展新型电池等产业对接",
+      "summary": "【天能股份：新技术、新赛道的培育周期普遍较长，部分业务尚处在培育爬坡阶段】天能股份在2026年第三季度业绩说明会中介绍，公司上市以来布局氢能、锂电、钠电、储能等方向，是基于动力电池行业长期技术迭代趋势所做的战略储备。新技术、新赛道的培育周期普遍较长，前期需要持续投入研发、产能与市场验证，目前部分业务...",
+      "source": "Smm_Cn",
+      "date": "2026-12-10",
+      "url": "https://news.smm.cn/news/ZCNVZL5CMP2YJUF64HXFVKLFIZMZEOUVS7WVXQA",
       "category": "industry"
     },
     {
-      "id": "http://world.people.com.cn/n1/2026/1209/c1002-40848447.html",
-      "title": "专访丨与中国创新同频共振——访德国博世集团董事会副主席马库斯·海恩--国际--人民网",
-      "summary": "新华社柏林12月9日电 专访｜与中国创新同频共振——访德国博世集团董事会副主席马库斯·海恩 新华社记者李函林 “每次访问中国，都能看到大量创新成果。”德国博世集团董事会副主席、智能出行集团主席...",
-      "source": "People_Cn",
+      "id": "https://www.manilatimes.net/2026/12/09/tmt-newswire/pr-newswire/tier-iv-to-develop-autonomous-transport-infrastructure-connecting-port-and-inland-hubs-with-suzuyo-and-suzuyo-auto-transportation-under-japanese-government-program/2486445",
+      "title": "TIER IV to develop autonomous transport infrastructure connecting port and inland hubs with Suzuyo and Suzuyo Auto Transportation under Japanese government program",
+      "summary": "TOKYO, Dec. 9, 2026 /PRNewswire/ -- TIER IV, the pioneering force behind open-source software for autonomous driving, is partnering with Suzuyo and Su...",
+      "source": "The Manila Times",
       "date": "2026-12-09",
-      "url": "http://world.people.com.cn/n1/2026/1209/c1002-40848447.html",
-      "category": "industry"
-    },
-    {
-      "id": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcnmxa2554384.d.html?vt=4",
-      "title": "周冠宇参加季候轮胎测试，安东内利替维斯塔潘买单，勒克莱尔自罚十秒——2026赛季尾声，F1车手关系网正在悄悄重构吗？",
-      "summary": "这三件事拼不出“车手关系网重构”：周冠宇参加季后测试是凯迪拉克的轮胎数据任务，并不直接决定正赛席位；安东内利请客是饭局玩笑，勒克莱尔的10秒罚单是赛会处罚而非自罚。 周冠宇测试是轮胎任务 测试性质：12月8日阿布扎比季后测试，周冠宇代表凯迪拉克驾驶MAC-26...",
-      "source": "Sina_Cn",
-      "date": "2026-12-09",
-      "url": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcnmxa2554384.d.html?vt=4",
-      "category": "industry"
-    },
-    {
-      "id": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcpauu2476529.d.html?vt=4",
-      "title": "FSD入华不是来夺冠的，而是来当‘智驾考官’的——当国产NOA已能默写科目一，谁还需要一个总在红灯右转处发呆的‘鲶鱼’？",
-      "summary": "特斯拉FSD入华首日就被曝出压实线、闯红灯、误入非机动车道，首日即压实线闯红灯，当不了“冠军”；但它带来的全球参照系，恰恰让国产NOA有了一个真刀真枪的“考官”。 入华五天的真实成绩单 违章清单：12月4日晚推送后，车主实测中迅速出现压实线、闯红灯、误闯非机动...",
-      "source": "Sina_Cn",
-      "date": "2026-12-09",
-      "url": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcpauu2476529.d.html?vt=4",
-      "category": "industry"
-    },
-    {
-      "id": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcnwnu5658645.d.html?vt=4",
-      "title": "周冠宇成为凯迪拉克储备车手后，中国车手‘留在围场’就等于成功？我们是不是低估了系统性突围的难度？",
-      "summary": "周冠宇以凯迪拉克储备车手身份留在围场，但这不等于成功，它更像守住重返发车格的入场券：2026赛季他全程随队、承担轮胎测试与模拟器工作，可正赛席位仍归博塔斯和佩雷兹，能否转正取决于席位变动而非“留在围场”这个身份本身。 储备车手不是挂名，是全年在岗的技术岗 出勤...",
-      "source": "Sina_Cn",
-      "date": "2026-12-09",
-      "url": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcnwnu5658645.d.html?vt=4",
-      "category": "industry"
-    },
-    {
-      "id": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcnsew5743255.d.html?vt=4",
-      "title": "FSD入华不是技术空降，而是一场‘鲶鱼实验’：当L2级辅助驾驶被标价6.4万，它倒逼出的到底是行业升级，还是用户信任的重新定价？",
-      "summary": "先厘清落地的是什么 分级定性：12月4日起分批推送的“特斯拉辅助驾驶套件”属于GB/T 40429-2021定义的L2级组合驾驶辅助，驾驶员须全程保持注意力、随时接管，交通责任由驾驶员承担。 硬件门槛：首批仅适配10款搭载HW4.0硬件的车型，HW3.0存量车...",
-      "source": "Sina_Cn",
-      "date": "2026-12-09",
-      "url": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcnsew5743255.d.html?vt=4",
-      "category": "tech"
-    },
-    {
-      "id": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcnsew5744094.d.html?vt=4",
-      "title": "HW3车主花6.4万元买下‘期货’，却被告知硬件已成‘数字古董’——智能汽车时代的软件订阅权，究竟该由谁定义？",
-      "summary": "特斯拉已承认HW3芯片存在硬件缺陷，有效内存带宽仅为HW4的八分之一，直接导致早年花6.4万元买断FSD的HW3车主无法获得完整新版功能。特斯拉尚未公布退款方案，目前只提出权益转移和购车折扣思路。 硬件分水岭：完整FSD为何跳过HW3 推送门槛：2026年12...",
-      "source": "Sina_Cn",
-      "date": "2026-12-09",
-      "url": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcnsew5744094.d.html?vt=4",
-      "category": "industry"
-    },
-    {
-      "id": "https://news.sina.cn/gn/2026-12-09/detail-inkcnwnu5685120.d.html?vt=4",
-      "title": "歼-15T舰载机飞行员谈精准降落：时速几百千米克服分毫误差",
-      "summary": "在第16届中国航展上，海军空警-600预警机、歼-35隐身舰载战斗机、歼-15T舰载战斗机翱翔海天、劲舞蓝天，以磅礴气势展现中国海军舰载机的体系化作战能力。...",
-      "source": "Sina_Cn",
-      "date": "2026-12-09",
-      "url": "https://news.sina.cn/gn/2026-12-09/detail-inkcnwnu5685120.d.html?vt=4",
-      "category": "industry"
-    },
-    {
-      "id": "https://k.sina.cn/article_5328858693_13d9fee4502002mmnk.html?from=news&subch=onews&vt=4",
-      "title": "都市车界|国内首个智驾专属车险落地北京：L2-L4纳入保障，责任认定不变",
-      "summary": "齐鲁晚报·齐鲁壹点记者 张雪12 月 8 日，据《财经》杂志报道，国内首个智能网联新能源汽车商业保险（下称 “专属产品”）已在北京试点上线，覆盖 L2 至 L4...",
-      "source": "Sina_Cn",
-      "date": "2026-12-09",
-      "url": "https://k.sina.cn/article_5328858693_13d9fee4502002mmnk.html?from=news&subch=onews&vt=4",
-      "category": "industry"
-    },
-    {
-      "id": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcppkn5545860.d.html?vt=4",
-      "title": "从成都招飞中心眼科淘汰率过半，到天安门阅兵‘楔形梯队头雁’：我国歼击机女飞行员选拔标准，二十年间经历了哪些静默升级？",
-      "summary": "当前歼击机女飞已全员通过长机资质考核，平均年龄不到27岁、人均飞行800余小时，00后姚天慧能单人驾机连续执行5小时任务——这组数据比“淘汰率”更直接地标出现阶段的实际准入......",
-      "source": "Sina_Cn",
-      "date": "2026-12-09",
-      "url": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcppkn5545860.d.html?vt=4",
-      "category": "industry"
-    },
-    {
-      "id": "https://k.sina.cn/article_1496814565_593793e5020029o95.html?from=news&subch=onews&vt=4",
-      "title": "“空中MPV”亮相珠海航展，瞄准千公里级“打飞的”出行市场丨新消费观察",
-      "summary": "封面新闻记者 欧阳宏宇12月8日，在第十六届中国国际航空航天博览会上，“成都造”新型航空器“空中MPV”对外亮相。据悉，该航空器由联合飞机集团发布，瞄准千公里级...",
-      "source": "Sina_Cn",
-      "date": "2026-12-09",
-      "url": "https://k.sina.cn/article_1496814565_593793e5020029o95.html?from=news&subch=onews&vt=4",
-      "category": "industry"
-    },
-    {
-      "id": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcpauu2466206.d.html?vt=4",
-      "title": "当‘买断’被定义为‘终身能力’，‘订阅’被定义为‘这段时间的能力’，车企正在重构汽车所有权的法律内涵吗？",
-      "summary": "法律条文上车主仍拥有车辆完整所有权，但实践中车企正通过软件授权和远程控制，把所有权拆成硬件与软件两层——买断变“首任车主终身能力”，订阅变“按时间租用能力”，部分智驾权益甚至过户即失效。 法律条文的所有权定义并没有被改写 四项权能仍是法定框架：全款购车即享有占...",
-      "source": "Sina_Cn",
-      "date": "2026-12-09",
-      "url": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcpauu2466206.d.html?vt=4",
-      "category": "industry"
-    },
-    {
-      "id": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcnwnw2412621.d.html?vt=4",
-      "title": "车企把智驾从‘标配赠品’变成‘月付会员’，消费者真正抗拒的到底是价格，还是权责模糊的付费安全感？",
-      "summary": "收费已铺开，但责任没有跟着转移 收费范围：目前开启收费的主要是L2级辅助驾驶，模式包括按月订阅、一次性买断和计入车价标配；特斯拉今年第三季度辅助驾驶订阅用户占比达50%，蔚来订阅渗透率接近20%，小鹏计划2027年第二季度对新购车用户收费。 责任归属：L2的法...",
-      "source": "Sina_Cn",
-      "date": "2026-12-09",
-      "url": "https://news.sina.cn/bignews/insight/2026-12-09/detail-inkcnwnw2412621.d.html?vt=4",
+      "url": "https://www.manilatimes.net/2026/12/09/tmt-newswire/pr-newswire/tier-iv-to-develop-autonomous-transport-infrastructure-connecting-port-and-inland-hubs-with-suzuyo-and-suzuyo-auto-transportation-under-japanese-government-program/2486445",
       "category": "industry"
     },
     {
@@ -180,6 +162,24 @@
       "source": "CNET",
       "date": "2026-12-03",
       "url": "https://www.cnet.com/home/electric-vehicles/ford-fathom-ev-latitude-ai-hands-free-highway-assist-data-centers/",
+      "category": "industry"
+    },
+    {
+      "id": "https://www.thenews.com.pk/latest/1426098-motional-launches-fully-driverless-robotaxis-on-uber-in-las-vegas",
+      "title": "Motional launches fully driverless Robotaxis on Uber in Las Vegas",
+      "summary": "Hyundai-backed Motional started completely autonomous paid cab trips on Uber’s platform in Las Vegas on Wednesday, debuting its self-driving taxi serv...",
+      "source": "The News International",
+      "date": "2026-12-02",
+      "url": "https://www.thenews.com.pk/latest/1426098-motional-launches-fully-driverless-robotaxis-on-uber-in-las-vegas",
+      "category": "product"
+    },
+    {
+      "id": "https://www.techradar.com/vehicle-tech/self-driving-vehicles/new-york-bans-monthly-subscription-fees-for-built-in-car-features-but-autonomous-driving-is-a-glaring-loophole",
+      "title": "New York bans monthly subscription fees for “built-in” car features - but autonomous driving is a glaring loophole",
+      "summary": "Move has been made to prevent built-in features from requiring monthly payments...",
+      "source": "TechRadar",
+      "date": "2026-12-02",
+      "url": "https://www.techradar.com/vehicle-tech/self-driving-vehicles/new-york-bans-monthly-subscription-fees-for-built-in-car-features-but-autonomous-driving-is-a-glaring-loophole",
       "category": "industry"
     }
   ]
