@@ -1,132 +1,150 @@
 {
-  "lastUpdated": "2026-12-19 05:49:40",
-  "totalCount": 24,
+  "lastUpdated": "2026-12-20 05:46:49",
+  "totalCount": 26,
   "news": [
     {
-      "id": "http://news.imobile.com.cn/articles/2026/1218/236450.shtml",
-      "title": "全新智己LS9 2.0正式上市，重构9系大六座价值标准",
-      "summary": "12月17日，上汽旗舰全新智己LS9 2.0正式上市，全系31.98万元起，标配全线控灵蜥底盘、三激光全维感知系统、高通骁龙SA8797&英伟达Thor双旗舰芯片、4D机械按摩座椅、B&O豪华音响等友商五十万级才可享有的豪华配置，一举重构行业9系旗舰价值标准...",
-      "source": "Imobile",
-      "date": "2026-12-18",
-      "url": "http://news.imobile.com.cn/articles/2026/1218/236450.shtml",
-      "category": "industry"
-    },
-    {
-      "id": "https://post.smzdm.com/p/anv58v83/",
-      "title": "智驾险落地，最值钱的两条都不是赔双倍",
-      "summary": "开通城市领航的车主，最怕的大概不是系统突然罢工，而是撞了之后的两件事：撞坏一颗激光雷达，普通车险条款未必写得清楚；走了一次保险，第二年保费整单上浮。12月上旬在北京试点落地的“智驾险”，冲着的就是这两......",
+      "id": "https://post.smzdm.com/p/ae6o86lq/",
+      "title": "新国标落地前，智驾为什么集体“降级”",
+      "summary": "进入12月，好几个品牌的智驾宣传页悄悄改了口：曾经挂在嘴边的\"L2.999\"“无限接近L3\"不见了，换成保守得多的\"组合驾驶辅助”。热搜上\"明年1月1日智驾集体降级\"的讨论里，有车主慌了——花两三万选装的智驾，明年就不合规了？能力没倒退一步，\"降级\"的说......",
       "source": "Smzdm",
-      "date": "2026-12-18",
-      "url": "https://post.smzdm.com/p/anv58v83/",
+      "date": "2026-12-19",
+      "url": "https://post.smzdm.com/p/ae6o86lq/",
       "category": "industry"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884920630364262502",
-      "title": "跨越山河的青春接力，9天国际志愿服务牵起友谊",
+      "id": "http://baijiahao.baidu.com/s?id=1884998646819067015",
+      "title": "一线城市白领通勤热衷选九号：这届职场人，为何爱上“..",
       "summary": "",
       "source": "News_Baidu",
-      "date": "2026-12-18",
-      "url": "http://baijiahao.baidu.com/s?id=1884920630364262502",
+      "date": "2026-12-19",
+      "url": "http://baijiahao.baidu.com/s?id=1884998646819067015",
       "category": "industry"
     },
     {
-      "id": "https://www.21jingji.com/article/20261218/herald/4713830124db98dff3a56ee4e51bf57c.html",
-      "title": "锚定2028年！上海印发“AI+消费”三年方案",
-      "summary": "锚定2028年！上海印发“AI+消费”三年方案。从千家万户到千商万店，上海正将人工智能培育成消费的新增长极。12月17日，上海市商务委、市经济信息化委、市发改委等部门联合印发《加快上海市“人工智能+消...",
+      "id": "http://baijiahao.baidu.com/s?id=1884924643739896347",
+      "title": "打通沪港AI创新通道：模速空间联合生态伙伴商汤科技..",
+      "summary": "12月9日，2026商汤科技AI论坛在香港科学园举行，此次论坛以“AI+CHINOVATION 赋能百业”为主题，聚焦“沪港科创平台联动·企业双向拓展”，围绕AI企业融资新格局与香港资本市场机遇、沪......",
+      "source": "News_Baidu",
+      "date": "2026-12-19",
+      "url": "http://baijiahao.baidu.com/s?id=1884924643739896347",
+      "category": "industry"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884908993751480815",
+      "title": "“九号奇妙之旅”福建场收官：三大维度全面升级，夯实..",
+      "summary": "",
+      "source": "News_Baidu",
+      "date": "2026-12-19",
+      "url": "http://baijiahao.baidu.com/s?id=1884908993751480815",
+      "category": "industry"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885015145749588643",
+      "title": "风雪满路，警蓝护航——黄石公安全警战雨雪冰冻，保畅..",
+      "summary": "",
+      "source": "News_Baidu",
+      "date": "2026-12-19",
+      "url": "http://baijiahao.baidu.com/s?id=1885015145749588643",
+      "category": "industry"
+    },
+    {
+      "id": "https://www.fx168news.com/article/1128028",
+      "title": "零下40℃见真章，启境双智能旗舰驰骋漠河-FX168",
+      "summary": "低温启动、积雪遮线、冰雪打滑、弱信号和车内采暖，直接关系冬季出行的安全与舒适。启境汽车冰雪狂欢季围绕这些真实需求，检验双智能旗舰在极寒环境下的综合实力。12月19日，在冬测最佳考场漠河，启境GT7、启境GX7双智能旗舰在零下40℃环境中，通过设置封闭场地冰...",
+      "source": "Fx168News",
+      "date": "2026-12-19",
+      "url": "https://www.fx168news.com/article/1128028",
+      "category": "industry"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885013552827671448",
+      "title": "以雪为令衡山交警守护群众出行平安",
+      "summary": "",
+      "source": "News_Baidu",
+      "date": "2026-12-19",
+      "url": "http://baijiahao.baidu.com/s?id=1885013552827671448",
+      "category": "industry"
+    },
+    {
+      "id": "https://post.smzdm.com/p/a03vmxmz/",
+      "title": "蔚来家宴端出过期一年的露露，用户企业也得先过保质期这一关",
+      "summary": "12月18日晚上，NIO Day 2026的前夜，蔚来在武汉办全球车友家宴。李斌、秦力洪都到了场。随后，车主群里一张罐底喷码的照片传了出来，桌上那罐露露核桃露生产日期是2024年12月3日，保质期12个月，按日子算，已经过期一年出头。这场家宴不是普通饭局......",
+      "source": "Smzdm",
+      "date": "2026-12-19",
+      "url": "https://post.smzdm.com/p/a03vmxmz/",
+      "category": "industry"
+    },
+    {
+      "id": "https://post.smzdm.com/p/al34z958/",
+      "title": "智能之上：知乎2026电Club新知技术大会聚焦AI与未来出行",
+      "summary": "12月19日，知乎2026电Club新知技术大会在深圳开幕。作为一年一度的新能源汽车行业技术盛会，本届大会以“智能之上”为主题，汇聚众多行业权威专家、一线从业者、汽车与AI领域答主，聚焦AI与智能出行深度融合，以汽车为起点连接更广泛的智能产业与未来生活。......",
+      "source": "Smzdm",
+      "date": "2026-12-19",
+      "url": "https://post.smzdm.com/p/al34z958/",
+      "category": "tech"
+    },
+    {
+      "id": "https://post.smzdm.com/p/al34z9ep/",
+      "title": "迄今最强国产旅行车！全新蔚来ET5T正式发布：电池租用17.08万起",
+      "summary": "快科技12月19日消息，蔚来NIO Day 2026今晚在武汉举行，蔚来创始人、董事长、CEO李斌登台介绍全新一代ET5T，并宣布新车正式开启预订。全新ET5T从中型升级为中大型旅行轿车，推出长续航豪......",
+      "source": "Smzdm",
+      "date": "2026-12-19",
+      "url": "https://post.smzdm.com/p/al34z9ep/",
+      "category": "product"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884994550183799841",
+      "title": "争分夺秒，排险救援！湖北消防风雪中营救群众13人",
+      "summary": "",
+      "source": "News_Baidu",
+      "date": "2026-12-19",
+      "url": "http://baijiahao.baidu.com/s?id=1884994550183799841",
+      "category": "industry"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885007487794735580",
+      "title": "风雪中的“医”靠！益阳市第四人民医院全力守护生命通..",
+      "summary": "",
+      "source": "News_Baidu",
+      "date": "2026-12-19",
+      "url": "http://baijiahao.baidu.com/s?id=1885007487794735580",
+      "category": "industry"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261219/herald/81260fa4cc697e0b75dafe1153568652.html",
+      "title": "广州天河32家社卫为新就业群体设置“暖新驿站”，推动家庭医生签约",
+      "summary": "广州天河32家社卫为新就业群体设置“暖新驿站”，推动家庭医生签约。近日，记者在“骑聚天河·同‘新’同行”——天河区新就业形态劳动者关爱日活动现场了解到，如今广州天河区的32家社区卫生服务机构都设有“暖...",
       "source": "21Jingji",
-      "date": "2026-12-18",
-      "url": "https://www.21jingji.com/article/20261218/herald/4713830124db98dff3a56ee4e51bf57c.html",
+      "date": "2026-12-19",
+      "url": "https://www.21jingji.com/article/20261219/herald/81260fa4cc697e0b75dafe1153568652.html",
       "category": "industry"
     },
     {
-      "id": "https://post.smzdm.com/p/a26qp6od/",
-      "title": "全新ET5T静态解禁：5060mm车长，766L后备箱里还有90L暗格",
-      "summary": "全新蔚来ET5T的静态品鉴在12月18日解禁。放出来的东西分三层：一套官方口径的尺寸和容积数字，一组和沃尔沃V90CC的对照，外加坐进展车的人的体感。这些内容都出自同一场活动，数字是厂商公布的口径，不是第三方实测；动态驾驶和续航没有解禁，价格定在12月1......",
-      "source": "Smzdm",
-      "date": "2026-12-18",
-      "url": "https://post.smzdm.com/p/a26qp6od/",
-      "category": "industry"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1884926617895148003",
-      "title": "赵席席：练就高空“穿针引线”绝活",
+      "id": "http://baijiahao.baidu.com/s?id=1885008362420744699",
+      "title": "文汇时评｜一法管两车，上海如何重新擦亮“城市名片”",
       "summary": "",
       "source": "News_Baidu",
-      "date": "2026-12-18",
-      "url": "http://baijiahao.baidu.com/s?id=1884926617895148003",
+      "date": "2026-12-19",
+      "url": "http://baijiahao.baidu.com/s?id=1885008362420744699",
       "category": "industry"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884918430514135601",
-      "title": "安徽：税护独角兽企业“高跳快跑”",
-      "summary": "",
-      "source": "News_Baidu",
-      "date": "2026-12-18",
-      "url": "http://baijiahao.baidu.com/s?id=1884918430514135601",
-      "category": "industry"
-    },
-    {
-      "id": "https://www.21jingji.com/article/20261219/c8dd4e7a3f7afeee28b22e1f2e4160b2.html",
-      "title": "魔芯科技 拿下100亿估值",
-      "summary": "魔芯科技拿下100亿估值。一位00后创立的企业，拿到约百亿元估值。11月，陈天润在乌镇演讲台上透露，今年以来，魔芯科技完成5轮融资，已募20亿元。其投资者中有华为、联想等产业顶流。他生于2000年，是...",
-      "source": "21Jingji",
-      "date": "2026-12-18",
-      "url": "https://www.21jingji.com/article/20261219/c8dd4e7a3f7afeee28b22e1f2e4160b2.html",
-      "category": "industry"
-    },
-    {
-      "id": "https://post.smzdm.com/p/a95k3kwe/",
-      "title": "保时捷CEO称911永不纯电，可911自己早就带电了",
-      "summary": "骆明楷说“永远不会推出纯电动版911”，这句话里其实装着三个不同的话题：911拒绝的只是“纯电”，同场带出的“涨价”是一个结构性均价目标，不是全系价签上调；至于“没有永远的燃油”，那是外人替他把话说满了。撑住“永不纯电”的四组词——今年6月他就说过同样的......",
+      "id": "https://post.smzdm.com/p/a95k7597/",
+      "title": "理想i6十个人里八成没选双马赫，9.3.0一推送，选了的开始偷着乐",
+      "summary": "理想i6车友圈最近分成了两拨。一拨晒车机截图：系统版本9.3.0，智能驾驶版本那行写着“理想VLA 2.5 M100*2”，选了两万块套装的车待遇明显不一样；另一拨没选的盯着自己屏幕上那行蒸馏版型号看......",
       "source": "Smzdm",
-      "date": "2026-12-18",
-      "url": "https://post.smzdm.com/p/a95k3kwe/",
+      "date": "2026-12-19",
+      "url": "https://post.smzdm.com/p/a95k7597/",
       "category": "industry"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884915428805110224",
-      "title": "文旅评说丨风雪逆行担使命 凡人微光暖张家界",
-      "summary": "",
-      "source": "News_Baidu",
-      "date": "2026-12-18",
-      "url": "http://baijiahao.baidu.com/s?id=1884915428805110224",
-      "category": "industry"
-    },
-    {
-      "id": "https://post.smzdm.com/p/a6z5k5re/",
-      "title": "车圈召回王！福特因气囊召回超34万辆Mustang 年内总召回已破1500万台",
-      "summary": "快科技12月18日消息，据路透社报道，美国国家公路交通安全管理局（NHTSA）今日披露，福特汽车将因安全气囊弹出缺陷，在美国召回343122辆Mustang跑车，涉及2018至2023年款车型。此次召......",
-      "source": "Smzdm",
-      "date": "2026-12-18",
-      "url": "https://post.smzdm.com/p/a6z5k5re/",
-      "category": "industry"
-    },
-    {
-      "id": "https://post.smzdm.com/p/a95k3k3o/",
-      "title": "新一代奔驰S级杭州上市101.6万起，低于此前推测，城区领航标配",
-      "summary": "12月18日晚，新一代梅赛德斯-奔驰S级在杭州上市：S400L鎏金版101.6万元，S450L 4MATIC星铂版120.5万元。上市前，博主梁小评曾推测这一代“价格不降、或120多万起步”；实际起售......",
-      "source": "Smzdm",
-      "date": "2026-12-18",
-      "url": "https://post.smzdm.com/p/a95k3k3o/",
-      "category": "industry"
-    },
-    {
-      "id": "https://post.smzdm.com/p/ak8owoq9/",
-      "title": "全新ET5T抢先体验：车长5060mm、坐姿更低，售价12月19日揭晓",
-      "summary": "12月18日上午，蔚来为全新ET5T办了一场媒体静态体验，韩路、初晓敏、电动知士等多位车评人同一天发出抢先视频。这批视频有个共同前提要先讲明白：全部出自同一场官方活动，看的是静止的车，聊坐姿、尺寸、内......",
-      "source": "Smzdm",
-      "date": "2026-12-18",
-      "url": "https://post.smzdm.com/p/ak8owoq9/",
-      "category": "industry"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1884920006174739094",
-      "title": "中企助克罗地亚首都扩大全无人驾驶Robotaxi载..",
-      "summary": "",
-      "source": "News_Baidu",
-      "date": "2026-12-18",
-      "url": "http://baijiahao.baidu.com/s?id=1884920006174739094",
-      "category": "industry"
+      "id": "https://www.ithome.com/1/044/598.htm",
+      "title": "全新 ET5T 亮相蔚来 NIO Day 2026：升格中大型旅行轿车，采用 900V 架构、三激光雷达智驾",
+      "summary": "IT之家 12 月 19 日现场消息，全新 ET5T 今日在武汉举办的 NIO Day 2026 上正式亮相。相比现款车型，新车从车身尺寸到平台架构均发生了级别上的变化，定位由中型旅行车跃升为中大型旅行车。 全新 ET5T 将提供长续航豪华版、高性能签名版、等高线特别版三个版型，今晚 21:00 开...",
+      "source": "Ithome",
+      "date": "2026-12-19",
+      "url": "https://www.ithome.com/1/044/598.htm",
+      "category": "tech"
     },
     {
       "id": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/weride-unveils-the-worlds-first-mass-produced-right-hand-drive-robotaxi-expanding-its-global-market-reach/2494191",
@@ -163,24 +181,6 @@
       "date": "2026-12-17",
       "url": "https://www.freepressjournal.in/tech/three-ahmedabad-school-kids-win-gold-at-world-robot-olympiad-2026-with-self-driving-car",
       "category": "industry"
-    },
-    {
-      "id": "https://www.indiatoday.in/education-today/news/story/world-robot-olympiad-2026-greenbotics-india-team-future-engineers-gold-medal-anand-mahindra-itspc-3062397-2026-12-16",
-      "title": "Gujarat boys build self-driving car, win World Robot Olympiad beating Germans",
-      "summary": "World Robot Olympiad 2026: Three school students from Gujarat's Ahmedabad won gold in the Future Engineers category at the World Robot Olympiad 2026, ...",
-      "source": "India Today",
-      "date": "2026-12-16",
-      "url": "https://www.indiatoday.in/education-today/news/story/world-robot-olympiad-2026-greenbotics-india-team-future-engineers-gold-medal-anand-mahindra-itspc-3062397-2026-12-16",
-      "category": "industry"
-    },
-    {
-      "id": "https://www.prnewswire.co.uk/news-releases/huawei-stellar-ai-autonomous-driving-network-unleashes-productivity-in-the-agentic-era-302969089.html",
-      "title": "Huawei Stellar AI Autonomous Driving Network Unleashes Productivity in the Agentic Era",
-      "summary": "/PRNewswire/ -- During the Smart Campus Forum held at GITEX GLOBAL 2026, Wang Hui, President of the NCE Data Communication Domain of Huawei's Data......",
-      "source": "PR Newswire UK",
-      "date": "2026-12-16",
-      "url": "https://www.prnewswire.co.uk/news-releases/huawei-stellar-ai-autonomous-driving-network-unleashes-productivity-in-the-agentic-era-302969089.html",
-      "category": "product"
     }
   ]
 }
